@@ -1,0 +1,4 @@
+interface:
+  display_name: "GG HK Value Investing"
+  short_description: "Analyze HK stocks with yfinance dividend payout, through-return, and disposable cash metrics."
+  default_prompt: "Use $gg-hk-value-investing to analyze Hong Kong stock tickers with the GG value-investing workflow."
