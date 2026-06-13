@@ -19,10 +19,10 @@ The current automated focus is:
 
 ## Required Runtime
 
-When running Python scripts for this project, use the user's Quant environment:
+When running Python scripts for this project, use a Python environment with `yfinance` installed. A dedicated Conda environment is recommended, but the environment name and installation path are user-specific.
 
 ```bash
-cmd.exe /C "D:\programs\miniconda3\Scripts\activate.bat && conda activate Quant && python <script> <args>"
+python <script> <args>
 ```
 
 ## Workflow
